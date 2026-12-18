@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or the experimental results, please cite it as below. / Se você usar este código ou os resultados, cite como abaixo."
+title: "Simplificação de malhas hexagonais em uma representação concisa"
+type: software
+license: MIT
+authors:
+  - family-names: "Kongevold"
+    given-names: "João"
+    affiliation: "Centro Federal de Educação Tecnológica Celso Suckow da Fonseca (CEFET/RJ)"
+  - family-names: "Mauro"
+    given-names: "Renato"
+    affiliation: "Centro Federal de Educação Tecnológica Celso Suckow da Fonseca (CEFET/RJ)"
+repository-code: "https://github.com/EIC-BCC/26_2-Simplificacao-de-malhas-hexagonais-em-uma-representacao-concisa"
